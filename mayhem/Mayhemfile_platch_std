@@ -1,0 +1,10 @@
+project: savantenvs/flutter-pi
+target: platch-std
+duration: 1200
+cmds:
+  - cmd: /mayhem/out/fuzz_platch_std
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/platch-std/testsuite
